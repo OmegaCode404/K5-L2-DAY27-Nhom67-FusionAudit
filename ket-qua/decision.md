@@ -12,6 +12,10 @@
 | sequence_04 | cam01, cam03, cam05 (các track còn lại), frame 0–19 | Release | Trung vị 2,45 px (`cam01`), 2,24 px (`cam03`), 2,77 px (`cam05`); xe đỗ vs xe chạy chênh ≤ 1,13 px (< `moving_px` 6,0); không có `calib_step` hay `moving_only` | — |
 | sequence_02 | cam01, cam03, cam05, toàn bộ track 1–10, frame 0–19 | Release | 0 cờ từ 6 luật; trung vị 1,9 px (cam01), 2,2 px (cam03), 2,3 px (cam05), max theo frame ≤ 0,24° (< 0,5°); xe đỗ − xe chạy chênh ≤ 1,5 px (max theo frame 4,5 px < 6 px); `calib_log` không đổi; cả 10 track `size_cv` = 0, `max_yaw_jump_deg` = 0°, 336–618 điểm LiDAR, tốc độ max 13,6 m/s | — |
 
+| sequence_03 | cam05, frame 0–9 | Rework (`SNS` / `PRC`) | `moving_only`: chênh xe chạy − xe đỗ trung vị 9,7 px (6,3–13,8 px) liền 10 frame; xe đỗ track 1 chỉ 1,9 px còn xe chạy track 10 (12,88 m/s) lệch 12,5 px → lệch đồng bộ thời gian | Khớp lại timestamp/trigger cam05 cho f0–9, chạy lại `fusion_checks_l2.py`: không còn cờ `moving_only`, chênh xe chạy − xe đỗ ≤ 6,0 px |
+| sequence_03 | track 2, frame 6–9 | Rework (`LBL`) | `yaw_flip`: nhảy góc 180° tại f6 và quay lại f10 (`max_yaw_jump_deg = 180°`), mở cam01 xác nhận mũi cuboid ngược đầu xe | Xoay lại yaw 180° cho track 2 f6–9; chạy lại không còn cờ `yaw_flip` |
+| sequence_03 | track 4 và track 6, frame 11–12 | Rework (`LBL`) | `implied_speed`: 84 m/s (nhảy 8,4 m giữa f11→f12), `size_cv=0,021` (tráo chiều rộng 1,935 ↔ 1,854 m), mở cam01 xác nhận tráo ID `4↔6` | Đổi lại đúng `track_id` cho cặp track 4 và 6 từ f12 trở đi; chạy lại `implied_speed` ≤ 30 m/s |
+| sequence_03 | cam01, cam03 (f0–19) và cam05 (f10–19), các track còn lại | Release | Không có `calib_step` hay `moving_only` ở các đoạn còn lại; 7/10 track còn lại `size_cv = 0`, `max_yaw_jump_deg = 0°` | — |
 
 Mã nguyên nhân: `LBL` (người gán nhãn; box ma chấp nhận cả `MDL`), `MDL` (mô hình tiền gán nhãn / box ma), `SNS` (cảm biến/calib; đồng bộ chấp nhận cả `PRC`), `PRC` (quy trình/xử lý dữ liệu; đồng bộ chấp nhận cả `SNS`).
 Hold: ghi rõ cần kiểm gì thêm.

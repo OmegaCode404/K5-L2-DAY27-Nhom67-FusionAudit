@@ -8,4 +8,6 @@ sequence_04,cam05,,khong,2,0,LBL,Rework,"Cùng 2 cờ xác nhận track 5 và tr
 sequence_02,cam01,,khong,0,0,khong,Release,"0 cờ từ 6 luật; residual trung vị 1,9 px (max 0,18° < 0,5°), xe đỗ 1,7 / xe chạy 2,3 px (chênh 0,6 px < 6 px); calib_log giữ nguyên f0–19; 10/10 track đạt chuẩn"
 sequence_02,cam03,,khong,0,0,khong,Release,"0 cờ từ 6 luật; residual trung vị 2,2 px (max 0,21° < 0,5°), xe đỗ 1,6 / xe chạy 3,1 px (chênh 1,5 px < 6 px); calib_log giữ nguyên f0–19; 10/10 track đạt chuẩn"
 sequence_02,cam05,,khong,0,0,khong,Release,"0 cờ từ 6 luật; residual trung vị 2,3 px (max 0,24° < 0,5°), xe đỗ 2,1 / xe chạy 2,5 px (chênh 0,4 px < 6 px); calib_log giữ nguyên f0–19; 10/10 track đạt chuẩn"
-
+sequence_03,cam01,,khong,3,0,LBL,Rework,"Xác nhận track 2 f6–9 lật yaw 180° và cặp track 4 & 6 đổi ID ở f11→12 (84 m/s, 8,4 m). Sửa yaw track 2 và tách/trả đúng ID 4–6; chạy lại fusion_checks_l2.py không còn cờ yaw_flip/implied_speed. Calib/đồng bộ cam01 đạt → các track khác Release"
+sequence_03,cam03,,khong,3,0,LBL,Rework,"Cùng 3 cờ nhãn track 2 (yaw_flip) và track 4/6 (implied_speed) với cam01 (không đếm trùng ở check_report); sửa nhãn 3D rồi chạy lại. Calib/đồng bộ cam03 đạt → các track khác Release"
+sequence_03,cam05,,co,4,0,SNS,Rework,"Xác nhận moving_only cam05 f0–9 (xe đỗ 1,9 px vs xe chạy 12,5 px, chênh trung vị 9,7 px > 6 px) là lệch đồng bộ thời gian (SNS/PRC), cộng 3 cờ nhãn track 2 và 4/6. Đồng bộ lại timestamp cam05 f0–9 và sửa 3 track nhãn rồi chạy lại không còn cờ; f10–19 các track còn lại Release"
