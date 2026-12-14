@@ -1,12 +1,12 @@
 # Day 27 · ngưỡng của nhóm. Mỗi dòng một lý do lấy từ track_health_0N.csv.
 calib_deg: 0.5          # tiêu chí lô, không đổi
 calib_min_frames: 3     # lý do: (P1) ngoài bậc thang seq01 cam03 f8–19 (12 frame liền, 1,10°), 228/228 camera×frame còn lại của seq01–04 có trung vị ≤ 0,38° (6,6 px) nên không có gai lẻ vượt 0,5°; 3 frame (0,3 s) đúng tiêu chí lô, lọc gai 1–2 frame mà vẫn bắt được bậc bắt đầu muộn tới f17 ở seq05; ≥ 5 sẽ bỏ sót bậc ngắn cuối chuỗi
-moving_px: 6.0          # lý do:
-moving_speed_ms: 1.0    # lý do:
+moving_px: 6.0          # lý do: các camera ngoài seq03-cam05 có moving-minus-static tối đa 4,5 px; riêng seq03-cam05 có 10 frame liên tiếp vượt 6 px (cờ trung vị 9,7 px), nên 6 px tách được dấu hiệu đồng bộ khỏi mức nền đo được.
+moving_speed_ms: 1.0    # lý do: track đỗ trong track_health_01..04 có tốc độ trung vị 0,36–0,75 m/s, còn track chạy là 6,77–13,36 m/s; 1,0 m/s nằm giữa hai cụm để phân nhóm xe đỗ/xe chạy.
 size_cv: 0.05           # lý do: (P1) 38/41 track size_cv = 0; seq01 track 3 = 0,111 (l 4,35→5,44 m, +25% từ f10) là đuôi thật; seq03 track 4/6 = 0,021 do đổi ID ở f12 (w 1,935↔1,854 m, chênh 4,2%), không phải trôi; size_drift cờ khi lệch > 2×0,05 = 10% so với 3 frame đầu, nằm giữa 4,2% và 25%; thử 0,02 thì sinh 2 cờ size_drift sai họ ở seq03 track 4/6
 yaw_jump_deg: 90        # lý do: (P1) 40/41 track max_yaw_jump_deg = 0,0°, chỉ seq03 track 2 = 180° (lật ở f6 và f10); xe thật ở 10 Hz chỉ quay vài độ/frame nên 90° nằm giữa khoảng trống 0°–180°, vẫn bắt lật 180° khi có nhiễu và bắt cả lỗi xoay 90° (đổi l/w)
-v_max_car_ms: 50        # lý do:
-no_support_frames: 3    # lý do:
+v_max_car_ms: 50        # lý do: tốc độ trung vị lớn nhất trong track_health_01..04 là 13,36 m/s; hai cờ seq03 (track 4 và 6, frame 11–12) nhảy 84 m/s, nên 50 m/s giữ khoảng cách với vận tốc xe quan sát được và bắt bước nhảy bất khả thi.
+no_support_frames: 3    # lý do: yêu cầu thiếu điểm LiDAR liên tiếp 3 frame để bỏ qua một hai frame nhiễu/che khuất ngắn; cờ đã thấy ở seq04 track 90 kéo dài 8 frame (f4–11), đủ dài để không bị lọc mất.
 min_points: 10
 match_gate_px: 120
 car_size_range: {l: [3.0, 6.0], w: [1.4, 2.3], h: [1.2, 2.2]}
