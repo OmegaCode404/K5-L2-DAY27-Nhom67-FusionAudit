@@ -4,7 +4,7 @@
 
 - Họ tên: Chu Việt Hùng
 - MSSV: 2A202603203
-- Email:
+- Email: viethung1982003@gmail.com
 - Bí danh & vai trò trong nhóm: P3 - Trưởng nhật ký (quản lý `ket-qua/audit_log.csv` trong quỹ 30 lượt, tổng hợp `ket-qua/check_report.md`, kiểm định `sequence_03` và điền phần `seq03` trong `qc6.csv`, `decision.md`)
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể
