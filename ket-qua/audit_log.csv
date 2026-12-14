@@ -1,0 +1,15 @@
+seq,frame,track_id,cam,reviewer,reason,finding
+sequence_01,8,5,cam03,P1,Xac nhan co calib_step cam03 f8-19 tren xe do,Xe do lech 28.3 px cung huong so voi box 2D; xac nhan loi calib SNS
+sequence_01,8,7,cam03,P1,So sanh xe chay (13 m/s) voi xe do cung frame 8 cam03,Xe chay lech 23.6 px cung huong xe do (khong phu thuoc van toc) -> calib SNS
+sequence_01,7,5,cam03,P1,Kiem tra moc truoc bac thang f7 tren cam03,Frame 7 chi lech 2.9 px -> xac nhan bac thang bat dau dung tu frame 8
+sequence_01,10,3,cam01,P1,Xac nhan co size_drift track 3 (+25% tu f10),Hinh chieu cam01 rong 201 px so voi detection 2D 179 px; LiDAR van 4.35 m -> loi nhan LBL
+sequence_03,2,10,cam05,P3,Xac nhan co moving_only cam05 f0-9 tren xe chay nhanh nhat (12.88 m/s),Xe chay truot manh khoi than xe (~12.5 px) trong khi box LiDAR om khit diem -> nghi dong bo
+sequence_03,2,1,cam05,P3,So sanh xe do (0.54 m/s) cung frame 2 cam05 de tach calib va dong bo,Xe do khop sat than xe (~1.9 px) -> xac nhan loi dong bo thoi gian SNS/PRC (khong phai calib)
+sequence_03,6,2,cam01,P3,Xac nhan co yaw_flip track 2 f6-9 (nhay 180 deg),Mui cuboid lat nguoc 180 do so voi dau xe tren anh cam01 -> loi nhan LBL
+sequence_03,10,2,cam01,P3,Kiem tra moc het lat yaw cua track 2 o frame 10,Frame 10 mui cuboid quay ve dung huong dau xe -> xac nhan doan loi f6-9
+sequence_03,12,4,cam01,P3,Xac nhan co implied_speed track 4 f11->12 (84 m/s),Track 4 nhay sang vi tri xe cua track 6 (cach 8.4 m) -> xac nhan ID swap LBL
+sequence_03,12,6,cam01,P3,Xac nhan co implied_speed track 6 f11->12 (84 m/s),Track 6 nhay nguoc ve vi tri xe cua track 4 -> xac nhan doi cap ID 4<->6 LBL
+sequence_04,0,5,cam01,P4,Xac nhan co size_plausible track 5 (l=9.50 m > 6.0 m),Box dai hon than xe that ro ret tren cam01 (median_residual_px=8.5) -> loi nhan LBL
+sequence_04,4,90,cam01,P4,Xac nhan co no_support track 90 f4-11 (0 diem LiDAR),Box ve o khoang trong khong co vat tren anh va LiDAR -> box ma LBL/MDL
+sequence_04,0,8,cam01,P4,Kiem tra bo sung khu vuc track 8 gan track 10 tren CVAT,Phat hien track 8 de trung len cung 1 xe voi track 10 (tam cach 1.74 m) -> loi nhan LBL
+sequence_04,0,10,cam01,P4,Xac nhan track 10 bi trung lap voi track 8,Xac nhan 2 cuboid de chung 1 xe o f0-19 (6 luat mac dinh khong bat) -> ghi Rework LBL
