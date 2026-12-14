@@ -25,9 +25,9 @@ Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
-- Xe đỗ track: ...
-- Xe chạy track: ...
-- Nhân chứng đang bất đồng (nếu có): ...
+- Xe đỗ track: `1` (tốc độ trung vị 0,58 m/s theo `track_health_01.csv`).
+- Xe chạy track: `7` (tốc độ trung vị 13,05 m/s theo `track_health_01.csv`).
+- Nhân chứng đang bất đồng (nếu có): Chưa thấy bất đồng rõ ở frame 0 theo residual hình chiếu–detection: track 1 lệch 1,0 px trên cam01 và 1,4 px trên cam05; track 7 lệch 0,8 px, 3,0 px và 2,3 px lần lượt trên cam01, cam03, cam05. Cần đối chiếu trực quan trên CVAT để xác nhận ghi nhận T1.
 
 ## Cá nhân
 
