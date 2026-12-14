@@ -4,7 +4,7 @@
 
 - Họ tên: Bùi Công Đạt
 - MSSV: 2A202603068
-- Email: 
+- Email: 26ai.datbc@vinuni.edu.vn
 - Bí danh & vai trò trong nhóm: P4 — Trưởng QC (`qc6.csv`, `decision.md`, phụ trách kiểm định `sequence_04`)
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể

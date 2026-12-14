@@ -17,7 +17,7 @@
 |   1 | Trần Quang Vinh | 2A202603054 |       | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
 |   2 | Vũ Minh Châu    | 2A202603102 |       | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp)         |
 |   3 | Chu Việt Hùng   | 2A202603203 |       | P3      | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt)                      |
-|   4 | Bùi Công Đạt    | 2A202603068 |       | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số)                |
+|   4 | Bùi Công Đạt    | 2A202603068 | | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số)                |
 |   5 | Phạm Công Bằng  | 2A202603134 |       | P5      | Điều phối (giữ giờ, 5 slide)                                           |
 
 
