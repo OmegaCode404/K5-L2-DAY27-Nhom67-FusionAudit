@@ -6,6 +6,7 @@
 | sequence_01 | cam03, frame 0–7 | Release | Trung vị 2,2 px (0,13°), xe đỗ 1,4 / xe chạy 2,9 px | — |
 | sequence_01 | track 3 (xe đỗ), frame 10–19 | Rework (`LBL`) | `size_drift` +25% (l 4,35 → 5,44 m, w/h không đổi); chiều dài điểm LiDAR trong box vẫn 4,35 m ở cả 20 frame; hình chiếu cam01 rộng 201 px so với detection 2D 179 px (f0–9 khớp: ≈ 180 px cả hai) | Sửa l = 4,35 m cho f10–19; chạy lại: `size_drift` track 3 không còn cờ, `size_cv` = 0 |
 | sequence_01 | cam01 và cam05, các track còn lại, frame 0–19 | Release | Trung vị 2,3 px (cam01) và 2,4 px (cam05); xe đỗ − xe chạy chênh ≤ 0,4 px; mọi track ≥ 345 điểm LiDAR; tốc độ ngầm lớn nhất 14,1 m/s; không có yaw lật | — |
+| sequence_02 | cam01, cam03, cam05, toàn bộ track 1–10, frame 0–19 | Release | 0 cờ từ 6 luật; trung vị 1,9 px (cam01), 2,2 px (cam03), 2,3 px (cam05), max theo frame ≤ 0,24° (< 0,5°); xe đỗ − xe chạy chênh ≤ 1,5 px (max theo frame 4,5 px < 6 px); `calib_log` không đổi; cả 10 track `size_cv` = 0, `max_yaw_jump_deg` = 0°, 336–618 điểm LiDAR, tốc độ max 13,6 m/s | — |
 
 Mã nguyên nhân: `LBL` (người gán nhãn; box ma chấp nhận cả `MDL`), `MDL` (mô hình tiền gán nhãn / box ma), `SNS` (cảm biến/calib; đồng bộ chấp nhận cả `PRC`), `PRC` (quy trình/xử lý dữ liệu; đồng bộ chấp nhận cả `SNS`).
 Hold: ghi rõ cần kiểm gì thêm.
