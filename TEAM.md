@@ -2,10 +2,10 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm (mã nhóm):
-- Lớp / Level:
+- Tên nhóm (mã nhóm): Nhom67
+- Lớp / Level: L2
 - Nhánh thực hiện: A / B / C
-- Repo nhóm: `K5-<Level>-DAY27-<TenNhom>-FusionAudit`
+- Repo nhóm: `K5-L2-DAY27-Nhom67-FusionAudit`
 
 ## Thành viên
 
@@ -16,7 +16,8 @@
 |   1 | ...    | ...  | ...   | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
 |   2 | ...    | ...  | ...   | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) |
 |   3 | ...    | ...  | ...   | P3      | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt; kiêm Điều phối nếu nhóm 4) |
-|   4 | ...    | ...  | ...   | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) |
+|   4 | Bùi Công Đạt | 2A202603068 | ... | P4 | Trưởng QC (`qc6.csv`, `decision.md`, `sequence_04`) |
+|   5 | ...    | ...  | ...   | P5      | Điều phối & Hold-out (`sequence_05`, `group_report.md`) |
 
 *(Nếu nhóm 5 người, thêm dòng `5` với bí danh `P5`, vai trò `Điều phối (giữ giờ, 5 slide)`.)*
 
