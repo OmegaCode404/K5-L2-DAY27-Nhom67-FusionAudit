@@ -16,6 +16,7 @@
 | sequence_03 | track 2, frame 6–9 | Rework (`LBL`) | `yaw_flip`: nhảy góc 180° tại f6 và quay lại f10 (`max_yaw_jump_deg = 180°`), mở cam01 xác nhận mũi cuboid ngược đầu xe | Xoay lại yaw 180° cho track 2 f6–9; chạy lại không còn cờ `yaw_flip` |
 | sequence_03 | track 4 và track 6, frame 11–12 | Rework (`LBL`) | `implied_speed`: 84 m/s (nhảy 8,4 m giữa f11→f12), `size_cv=0,021` (tráo chiều rộng 1,935 ↔ 1,854 m), mở cam01 xác nhận tráo ID `4↔6` | Đổi lại đúng `track_id` cho cặp track 4 và 6 từ f12 trở đi; chạy lại `implied_speed` ≤ 30 m/s |
 | sequence_03 | cam01, cam03 (f0–19) và cam05 (f10–19), các track còn lại | Release | Không có `calib_step` hay `moving_only` ở các đoạn còn lại; 7/10 track còn lại `size_cv = 0`, `max_yaw_jump_deg = 0°` | — |
+| sequence_05 | cam01, cam03, cam05 (toàn bộ sequence) | Hold (`chua_kiem`) | Chưa có gói dữ liệu `day27_holdout_seq05.zip` để chạy hold-out (`flags_holdout.csv` chưa có cờ; quỹ mở ảnh còn 16/30 lượt) | Sau khi nhận `day27_holdout_seq05.zip`, giải nén vào `data/sequence_05`, chạy `fusion_checks_l2.py` đúng 1 lần với ngưỡng tại `lock-d27` và xác minh cờ bằng quỹ 16 lượt còn lại để chốt Release/Rework |
 
 Mã nguyên nhân: `LBL` (người gán nhãn; box ma chấp nhận cả `MDL`), `MDL` (mô hình tiền gán nhãn / box ma), `SNS` (cảm biến/calib; đồng bộ chấp nhận cả `PRC`), `PRC` (quy trình/xử lý dữ liệu; đồng bộ chấp nhận cả `SNS`).
 Hold: ghi rõ cần kiểm gì thêm.
